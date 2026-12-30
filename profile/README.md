@@ -27,7 +27,7 @@ Setiap repository mewakili satu mata kuliah pada semester tertentu, dengan forma
 
 ### Daftar Repository per Semester
 
-#### Semester 1 (berjalan)
+#### Semester 1 (Selesai)
 | Repository | Deskripsi |
 |---|---|
 | [Praktikum-Teknologi-Web-dan-Aplikasi-Semester-1](https://github.com/Andy-TRI-C-26/Praktikum-Teknologi-Web-dan-Aplikasi-Semester-1) | Mini project selama semester 1 |
@@ -61,7 +61,7 @@ Each repository represents one subject for a given semester, following this nami
 
 ### Repositories by Semester
 
-#### Semester 1 (ongoing)
+#### Semester 1 (done)
 | Repository | Description |
 |---|---|
 | [Praktikum-Teknologi-Web-dan-Aplikasi-Semester-1](https://github.com/Andy-TRI-C-26/Praktikum-Teknologi-Web-dan-Aplikasi-Semester-1) | Mini project for semester 1 |
